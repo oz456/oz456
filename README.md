@@ -18,16 +18,6 @@
 <img src="wallpaper_ascii.svg" width="90.4%" alt="Shinchan ASCII Art Wallpaper"/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/s02.svg"/>
-  <img src="assets/light/s02.svg" alt="02 — selected"/>
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/projects.svg"/>
-  <img src="assets/light/projects.svg" alt="selected projects"/>
-</picture>
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg"/>
   <img src="assets/light/footer.svg" alt="status"/>
 </picture>
