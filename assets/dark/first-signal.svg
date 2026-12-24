@@ -2,7 +2,7 @@
   <style>
     :root { --bone: #EEEEEE; --rule: #444444; --muted: #999999; --dim: #777777; --accent: #BBBBBB; --ghost: #2A2A2A; --node-bg: #0D1117; }
     .mono { font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
-    .reel { animation: reel 20s linear infinite; }
+    .reel { animation: reel 48s linear infinite; }
     @keyframes reel { from { transform: translateY(0); } to { transform: translateY(-2800px); } }
     .tw0 { animation: tw 3.4s ease-in-out infinite; }
     .tw1 { animation: tw 4.6s ease-in-out 1.2s infinite; }
