@@ -19,7 +19,7 @@
     .esat { transform-origin: 250px 360px; animation: sp 20s linear infinite; }
     .nsat { transform-origin: 286px 2406px; animation: rsp 18s linear infinite; }
     .bin { transform-origin: 364px 1154px; animation: sp 9s linear infinite; }
-    .sig { stroke-dasharray: 120 3000; stroke-dashoffset: 3120; animation: sg 11s linear infinite; }
+    .sig { stroke-dasharray: 160 3260; stroke-dashoffset: 3420; animation: sg 48s linear infinite; }
     @keyframes sg { to { stroke-dashoffset: 0; } }
     .probe { animation: pr 6s ease-in-out infinite; }
     @keyframes pr { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(4px, -5px); } }
